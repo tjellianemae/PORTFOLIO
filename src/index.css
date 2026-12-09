@@ -1,0 +1,305 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #222;
+    background: linear-gradient(to bottom, #f3f4f6, #9ca3af);
+}
+
+/* Makes the footer stay at the bottom */
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Headings */
+h1 {
+    font-size: 26px;
+    margin: 0 0 12px;
+}
+
+main h2 {
+    font-size: 19px;
+    margin: 24px 0 10px;
+}
+
+h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 5%;
+    background: white;
+    border-bottom: 1px solid #ccc;
+}
+
+nav a {
+    margin-left: 16px;
+    color: #555;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+nav a.active {
+    color: #000;
+    font-weight: bold;
+}
+
+/* Main */
+main {
+    flex: 1;
+    padding: 24px 5% 32px;
+}
+
+/* Footer */
+footer {
+    padding: 8px 5%;
+    text-align: center;
+    color: #000;
+    font-size: 12px;
+}
+
+/* Cards */
+.card {
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(to bottom, #888e9b, #6b6b6b) border-box;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+}
+
+.card p {
+    margin: 0 0 8px;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Home */
+.hero {
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(to bottom, #888e9b, #6b6b6b) border-box;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 8px 0;
+}
+
+.hero h2 {
+    color: #555;
+    margin-top: 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #374151;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.do-list {
+    display: flex;
+    gap: 16px;
+}
+
+.do-list .card {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* About */
+.intro {
+    font-size: 15px;
+    padding: 20px 24px;
+}
+
+.intro p {
+    margin: 0 0 14px;
+    line-height: 1.6;
+}
+
+.intro p:last-child {
+    margin-bottom: 0;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 0;
+}
+
+.grid .card {
+    flex: 1 1 200px;
+    margin-bottom: 0;
+}
+
+.two-col {
+    display: flex;
+    gap: 16px;
+}
+
+.two-col > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.two-col .card {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* Contact */
+.contact-layout {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.contact-info {
+    flex: 0 0 260px;
+    margin-bottom: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(to bottom, #888e9b, #6b6b6b) border-box;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 16px 20px;
+}
+
+form label {
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    padding: 8px;
+    border: 1px solid #888;
+    border-radius: 4px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 12px;
+    align-self: flex-start;
+    padding: 10px 24px;
+    background: #374151;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #111827;
+}
+
+.card label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.card input {
+    padding: 6px 8px;
+    border: 1px solid #888;
+    border-radius: 4px;
+}
+
+/* Like button */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.card small {
+    color: #555;
+}
+
+.like-btn {
+    padding: 4px 14px;
+    background: #dbdbdb;
+    border: 1px solid #ffffff;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.like-btn:hover {
+    background: #ffe4e6;
+}
+
+.like-btn:active {
+    transform: scale(0.95);
+}
+
+/* Wave button */
+.btn {
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #111827;
+}
+
+.wave-card {
+    text-align: center;
+}
+
+.wave-card .btn {
+    margin-top: 8px;
+}
+
+.wave-count {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.card input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-left: 0;
+}
+
+.greeting {
+    margin-top: 12px;
+    color: #374151;
+}
